@@ -1,0 +1,23 @@
+{
+  "header": {
+    "home": "Ana Sayfa",
+    "headphones": "Kulaklıklar",
+    "speakers": "Hoparlörler",
+    "earphones": "Kulak İçi Kulaklıklar"
+  },
+  "hero": {
+    "title": "Size en iyi ses ekipmanını sunuyoruz",
+    "description": "New York şehrinin kalbinde bulunan Audiophile, yüksek kaliteli kulaklıklar, kulak içi kulaklıklar, hoparlörler ve ses aksesuarları için önde gelen mağazadır. Geniş bir gösterim alanımız ve lüks demo odalarımız var, ürünlerimizi inceleyebilir ve deneyimleyebilirsiniz. Mağazamızı ziyaret edin ve Audiophile’i taşınabilir ses ekipmanınızı satın almak için en iyi yer haline getiren harika ekibimizle tanışın."
+  },
+  "cta": {
+    "add": "Sepete Ekle"
+  },
+  "main": {
+    "first": "Özellikler",
+    "second": "Kutunun İçindekiler"
+  },
+  "footer": {
+    "title": "Audiophile, tüm ses ihtiyaçlarınızı karşılamak için tek durak noktasıdır. Küçük bir müzik severler ve ses uzmanları ekibiyiz ve kişisel ses cihazlarınızı en iyi şekilde kullanmanıza yardımcı olmaya adadık. Demo alanlarımızı ziyaret edin — haftanın 7 günü açığız.",
+    "copyright": "Telif Hakkı 2021. Tüm hakları saklıdır."
+  }
+}

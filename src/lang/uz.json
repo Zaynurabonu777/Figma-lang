@@ -1,0 +1,23 @@
+{
+  "header": {
+    "home": "Bosh sahifa",
+    "headphones": "Quloqchinlar",
+    "speakers": "Kolonka",
+    "earphones": "Naushniklar"
+  },
+  "hero": {
+    "title": "Siz uchun eng yaxshi audio uskunalarni taqdim etamiz",
+    "description": "Nyu-York shahrining markazida joylashgan Audiophile — yuqori sifatli naushniklar, quloqchinlar, spikerlar va audio aksessuarlar uchun yetakchi do‘kon. Bizda keng ko‘rgazma zali va hashamatli demo xonalari mavjud bo‘lib, siz mahsulotlarimizni ko‘rib, sinab ko‘rishingiz mumkin. Do‘konimizga tashrif buyuring va Audiophile’ni portativ audio uskunalarni xarid qilish uchun eng yaxshi joy qilgan ajoyib jamoamiz bilan tanishing."
+  },
+  "cta": {
+    "add": "Savatga qo'shish"
+  },
+  "main": {
+    "first": "Xususiyatlar",
+    "second": "Quti ichida"
+  },
+  "footer": {
+    "title": "Audiophile — bu barcha audio ehtiyojlaringizni qondirish uchun yagona manzil. Biz musiqa ixlosmandlari va ovoz mutaxassislaridan iborat kichik jamoamiz va shaxsiy audio qurilmalaringizdan maksimal darajada foydalanishingizga yordam berishga bag‘ishlanganmiz. Demo markazimizga tashrif buyuring — biz haftaning 7 kuni ochiqmiz.",
+    "copyright": "Mualliflik huquqi 2021. Barcha huquqlar himoyalangan."
+  }
+}

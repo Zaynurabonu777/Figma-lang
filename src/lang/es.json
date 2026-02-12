@@ -1,0 +1,23 @@
+{
+  "header": {
+    "home": "Inicio",
+    "headphones": "Auriculares",
+    "speakers": "Altavoces",
+    "earphones": "Auriculares internos"
+  },
+  "hero": {
+    "title": "Ofreciéndote el mejor equipo de audio",
+    "description": "Ubicado en el corazón de la ciudad de Nueva York, Audiophile es la tienda principal para auriculares de alta gama, auriculares internos, altavoces y accesorios de audio. Contamos con una amplia sala de exposición y lujosas salas de demostración para que puedas explorar y experimentar una amplia gama de nuestros productos. Visita nuestra tienda y conoce al fantástico equipo que hace de Audiophile el mejor lugar para comprar tu equipo de audio portátil."
+  },
+  "cta": {
+    "add": "Añadir al carrito"
+  },
+  "main": {
+    "first": "Características",
+    "second": "En la caja"
+  },
+  "footer": {
+    "title": "Audiophile es un lugar único para satisfacer todas tus necesidades de audio. Somos un pequeño equipo de amantes de la música y especialistas en sonido dedicados a ayudarte a aprovechar al máximo tu audio personal. Visita nuestras instalaciones de demostración — estamos abiertos los 7 días de la semana.",
+    "copyright": "Copyright 2021. Todos los derechos reservados."
+  }
+}
